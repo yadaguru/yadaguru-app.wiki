@@ -4,7 +4,7 @@
 
 Gets all generated reminders for a specific user.
 
-Returns reminders, grouped by timeframe:
+Response:
 ```json
 [{ 
   "timeframe": "Named timeframe (e.g. 'To Do Immediately', 'By 2/1/2017'",
@@ -23,7 +23,7 @@ Returns reminders, grouped by timeframe:
 
 Gets all of a user's schools.
 
-Returns:
+Response:
 ```json
 [{
   "id": "1",
@@ -37,7 +37,7 @@ Returns:
 
 Adds a school for a user.
 
-Data to POST:
+Request data:
 ```json
 {
   "name": "Name of School",
@@ -50,7 +50,7 @@ Data to POST:
 
 Updates a school for a user.
 
-Data to PUT:
+Request data:
 ```json
 {
   "name": "Name of School",
@@ -74,7 +74,7 @@ Creates a new user. Returns the new user's ID.
 
 Updates a user.
 
-Data to PUT:
+Request data:
 ```json
 {
   "phone_number": "1234567890",
