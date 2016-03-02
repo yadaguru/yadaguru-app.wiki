@@ -1,7 +1,8 @@
 ##Reminders
 ###GET
 `GET /api/reminders?u=<user_id>` 
-
+Proposed change:
+`GET /api/users/{user_id}/reminders`
 Gets all generated reminders for a specific user.
 
 Response:
@@ -19,7 +20,9 @@ Response:
 
 ##Schools
 ###GET
-`GET /api/schools?u=<user_id>`
+`GET /api/schools?u=<user_id>` 
+Proposed change:
+`GET /api/users/{user_id}/schools`
 
 Gets all of a user's schools.
 
@@ -34,6 +37,8 @@ Response:
 ```
 ###POST
 `POST /api/schools/?u=<user_id>`
+Proposed change:
+`POST /api/users/{user_id}/schools`
 
 Adds a school for a user.
 
@@ -46,7 +51,9 @@ Request data:
 }
 ```
 ###PUT
-`PUT /api/schools/<school_id>?u=<user_id>`
+`PUT /api/schools/<school_id>?u=<user_id>` 
+Proposed change:
+`PUT /api/users/{user_id}/schools/{school_id}`
 
 Updates a school for a user.
 
@@ -59,7 +66,9 @@ Request data:
 }
 ```
 ###DELETE
-`DELETE /api/schools/<school_id>?u=<user_id>`
+`DELETE /api/schools/<school_id>?u=<user_id>` 
+Proposed change:
+`DELETE /api/users/{user_id}/schools/{school_id}`
 
 Deletes a school for a user.
 
@@ -70,7 +79,7 @@ Deletes a school for a user.
 Creates a new user. Returns the new user's ID.
 
 ###PUT
-`PUT /api/users/<user_id>`
+`PUT /api/users/{user_id}`
 
 Updates a user.
 
@@ -84,6 +93,6 @@ Request data:
 ```
 
 ###DELETE
-`DELETE /api/users/<user_id>`
+`DELETE /api/users/{user_id}`
 
 Deletes a user.
