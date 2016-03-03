@@ -34,7 +34,7 @@ Response:
 ###POST
 `POST /api/users/{user_id}/schools`
 
-Adds a school for a user.
+Adds a school for a user. Responds by returning all schools for the user.
 
 Request data:
 ```json
@@ -44,6 +44,17 @@ Request data:
   "is_active": "true"
 }
 ```
+
+Response data:
+```json
+[{
+  "id": "1",
+  "name": "Name of School",
+  "due_date": "2017-02-01",
+  "is_active": "true"
+}]
+```
+
 ###PUT
 `PUT /api/users/{user_id}/schools/{school_id}`
 
