@@ -29,7 +29,9 @@
   late_detail   TEXT                            NOT NULL  ***
 ```
 * - The display text for the timeframe (To do immediately, By 2/1/2017)
+
 ** - A hard date, needed for sorting.
+
 *** - not sure if `late_message` and `late_detail` are still needed. 
 
 ##base_reminders (the template for generating reminders)
