@@ -18,15 +18,15 @@
 
 ##reminders (user's generated reminders)
 ```
-  id            SERIAL  PRIMARY KEY             NOT NULL
-  user_id       INT     REFERENCES users (id)   NOT NULL
-  timeframe     TEXT                            NOT NULL  *
-  due_date      DATE                            NOT NULL  **
-  name          TEXT                            NOT NULL
-  message       TEXT                            NOT NULL
-  detail        TEXT                            NOT NULL
-  late_message  TEXT                            NOT NULL  ***
-  late_detail   TEXT                            NOT NULL  ***
+  id            SERIAL  PRIMARY KEY              NOT NULL
+  school_id     INT     REFERENCES schools (id)  NOT NULL
+  timeframe     TEXT                             NOT NULL  *
+  due_date      DATE                             NOT NULL  **
+  name          TEXT                             NOT NULL
+  message       TEXT                             NOT NULL
+  detail        TEXT                             NOT NULL
+  late_message  TEXT                             NOT NULL  ***
+  late_detail   TEXT                             NOT NULL  ***
 ```
 * - The display text for the timeframe (To do immediately, By 2/1/2017)
 
