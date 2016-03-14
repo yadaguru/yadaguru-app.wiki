@@ -17,6 +17,7 @@ Response:
 ```
 
 `GET /api/reminders/{user_id}/schools/{school_id}/`
+
 Gets all reminders for a user, for a specific school.
 
 Response: 
