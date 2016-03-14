@@ -21,6 +21,7 @@
 ```
   id            SERIAL  PRIMARY KEY              NOT NULL
   school_id     INT     REFERENCES schools (id)  NOT NULL
+  user_id       INT     REFERENCES users (id)    NOT NULL
   timeframe     TEXT                             NOT NULL  *
   due_date      DATE                             NOT NULL  **
   name          TEXT                             NOT NULL
