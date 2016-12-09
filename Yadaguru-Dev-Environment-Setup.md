@@ -137,10 +137,10 @@ and see `Starting http server on port: 3005`.
 
 The Yadaguru development stack should be ready; let's verify this.
 
-Browsing to `localhost:3000` you should see the Yadaguru app. You should be able to create a new account and
+Browsing to [localhost:3000](http://localhost:3000) you should see the Yadaguru app. You should be able to create a new account and
 add school(s).
 
-Browing to `localhost:8000` you should get the admin login screen. You can login with the username `admin` and
+Browing to [localhost:9000](http://localhost:9000) you should get the admin login screen. You can login with the username `admin` and
 the password `password`. Once logged in, you should be able to view, create, update, and delete any of the
 resources.
 
