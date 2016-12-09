@@ -1,5 +1,3 @@
-#Yadaguru Dev Environent Setup
-
 Follow this guide to get a complete local development stack for Yadaguru up-and-running on your machine.
 
 ##Step 1 - Install Docker
