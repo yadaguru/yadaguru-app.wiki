@@ -76,9 +76,10 @@ This will install all dependencies for the API.
 cd ~/yadaguru/yadaguru-app
 npm install
 bower install
+gulp build
 ```
 
-This will install all development and app dependencies. *NOTE:* bower may ask you to resolve version conflicts
+This will install all development and app dependencies, and build the js/css assets. *NOTE:* bower may ask you to resolve version conflicts
 for some packages. If this occurs, refer to the `bower.json` file for the correct version.
 
 ###yadaguru-admin
