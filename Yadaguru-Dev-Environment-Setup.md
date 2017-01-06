@@ -37,8 +37,7 @@ mocha for running back-end tests.
 
 ##Step 5 - Pull down the repos
 
-Pull all of the Yadaguru repos into a folder called `yadaguru` in your home folder. *IMPORTANT NOTE:* This guide assumes that all repos will reside in a folder called `yadaguru` in your home folder. If you place the repos elswhere, you will need to modify the [docker-compose.yml](https://github.com/yadaguru/dockerfiles/blob/master/compose/yada-dev-stack/docker-compose.yml) file in the `dockerfiles` repo to mount the volumes to the appropriate location.
-
+Pull all of the Yadaguru repos into a folder called `yadaguru` in your home folder. 
 ```
 mkdir ~/yadaguru
 cd ~/yadaguru
@@ -95,7 +94,8 @@ occurs, refer to the [bower.json](https://github.com/yadaguru/yadaguru-aadmin/bl
 
 ##Step 7 - docker-compose up
 
-This will bring up the entire Yadaguru development stack.
+This will bring up the entire Yadaguru development stack. *IMPORTANT NOTE:* This guide assumes that all repos will reside in a folder called `yadaguru` in your home folder. If you place the repos elsewhere, you will need to modify the [docker-compose.yml](https://github.com/yadaguru/dockerfiles/blob/master/compose/yada-dev-stack/docker-compose.yml) file in the `dockerfiles` repo to mount the volumes to the appropriate location.
+
 
 ```
 cd ~/yadaguru/dockerfiles/compose/yada-dev-stack
