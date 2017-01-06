@@ -37,7 +37,7 @@ mocha for running back-end tests.
 
 ##Step 5 - Pull down the repos
 
-Pull all of the Yadaguru repos into a folder called `yadaguru` in your home folder.
+Pull all of the Yadaguru repos into a folder called `yadaguru` in your home folder. *IMPORTANT NOTE:* This guide assumes that all repos will reside in a folder called `yadaguru` in your home folder. If you place the repos elswhere, you will need to modify the [docker-compose.yml](https://github.com/yadaguru/dockerfiles/blob/master/compose/yada-dev-stack/docker-compose.yml) file in the `dockerfiles` repo to mount the volumes to the appropriate location.
 
 ```
 mkdir ~/yadaguru
@@ -80,7 +80,7 @@ gulp build
 ```
 
 This will install all development and app dependencies, and build the js/css assets. *NOTE:* bower may ask you to resolve version conflicts
-for some packages. If this occurs, refer to the `bower.json` file for the correct version.
+for some packages. If this occurs, refer to the [bower.json](https://github.com/yadaguru/yadaguru-app/blob/master/bower.json) file for the correct version.
 
 ###yadaguru-admin
 
@@ -91,7 +91,7 @@ npm install
 
 This will install all development and app dependencies. For this project, `npm install` will also run 
 `bower install` when finished. *NOTE:* bower may ask you to resolve version conflicts for some packages. If this
-occurs, refer to the `bower.json` file for the correct version.
+occurs, refer to the [bower.json](https://github.com/yadaguru/yadaguru-aadmin/blob/master/bower.json) file for the correct version.
 
 ##Step 7 - docker-compose up
 
