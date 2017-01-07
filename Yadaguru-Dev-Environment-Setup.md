@@ -245,5 +245,5 @@ Postgres is exposed on port 5432, if you need to connect directly to the databas
 psql -h localhost -p 5432 -d yadaguru -U yadaguru --password
 ```
 
-and enter the password `yadaguru`. *NOTE* that you will need to have sql installed on your host machine.
+and enter the password `yadaguru`. *NOTE* that you will need to have psql installed on your host machine.
 See installation instructions [here](https://www.postgresql.org/download/).
