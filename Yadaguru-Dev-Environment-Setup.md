@@ -30,6 +30,7 @@ npm install -g gulp
 npm install -g bower
 npm install -g karma
 npm install -g mocha
+npm install -g sequelize-cli
 ```
 
 This will install the gulp task runner, the bower package manager, karma for running front-end tests, and 
@@ -134,7 +135,18 @@ docker logs -f <container-name>
 This will tail the stdout of the container. You will know that the stack is ready if you tail the api container
 and see `Starting http server on port: 3005`.
 
-##Step 8 - Verify
+##Step 8 - Run Migrations
+
+Go to the API repo and run the DB migration script.
+
+```
+cd ~/yadaguru/yadaguru-api
+npm run migrations
+```
+
+This will update the database schema with recent changes.
+
+##Step 9 - Verify
 
 The Yadaguru development stack should be ready; let's verify this.
 
@@ -145,7 +157,7 @@ Browing to [localhost:9000](http://localhost:9000) you should get the admin logi
 the password `password`. Once logged in, you should be able to view, create, update, and delete any of the
 resources.
 
-##Step 9 - Test
+##Step 10 - Test
 
 `yadaguru-api` and `yadaguru-admin` both have test suites. You can further verify that everything is working
 by running the tests. 
@@ -164,7 +176,7 @@ npm test
 
 to test the API.
 
-##Step 10 - Code!
+##Step 11 - Code!
 
 Congratulations! You now have your own personal Yadaguru running on your computer. We need lots of development
 help. Check out our [waffle.io](https://waffle.io/yadaguru/yadaguru-app) board to see where you can help.
