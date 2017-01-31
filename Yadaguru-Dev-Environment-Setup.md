@@ -176,7 +176,13 @@ npm test
 
 to test the API.
 
-##Step 11 - Code!
+##Step 11 - Create an account and login.
+
+In order to work on the app, you will need to create an account on your local dev setup. To do this, follow the onboarding process in `yadaguru-app`. Any 10 digit number will work for the phone number. The generated confirmation code will be outputted to the Chrome dev tools console. Once you create an account, add a test school (and set a date at least 90 days from now).
+
+If you need to start fresh with a new account, click on the speech bubble icon and, and then select "Forget my phone number." This will delete your user, schools, and reminders from the database, as well as clear the local storage keys holding your access token and onboarding state.
+
+##Step 12 - Code!
 
 Congratulations! You now have your own personal Yadaguru running on your computer. We need lots of development
 help. Check out our [waffle.io](https://waffle.io/yadaguru/yadaguru-app) board to see where you can help.
