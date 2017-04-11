@@ -1,6 +1,6 @@
 Follow this guide to get a complete local development stack for Yadaguru up-and-running on your machine.
 
-##Step 1 - Install Docker
+## Step 1 - Install Docker
 
 If you are not familiar with Docker, check out their [Getting Started](https://docs.docker.com/engine/getstarted/)
 guide. 
@@ -9,19 +9,19 @@ guide.
  - [Windows Installation](https://docs.docker.com/docker-for-windows/)
  - [Linux Installation](https://docs.docker.com/engine/installation/linux/)
 
-##Step 2 - Install Docker Compose
+## Step 2 - Install Docker Compose
 
 This will allow you to bring up an entire stack at once. See installation instructions 
 [here](https://docs.docker.com/compose/install/).
 
-##Step 3 - Install NodeJS
+## Step 3 - Install NodeJS
 
 While NodeJS will automatically be setup in the yadaguru/api container, it will still need to be setup
 on the host machine in order to use NPM.
 
 See installation instructions [here](https://nodejs.org/en/download/package-manager/).
 
-##Step 4 - Install Build Tools
+## Step 4 - Install Build Tools
 
 In the terminal, run the following commands to globally install the necessary build tools:
 
@@ -36,7 +36,7 @@ npm install -g sequelize-cli
 This will install the gulp task runner, the bower package manager, karma for running front-end tests, and 
 mocha for running back-end tests.
 
-##Step 5 - Pull down the repos
+## Step 5 - Pull down the repos
 
 Pull all of the Yadaguru repos into a folder called `yadaguru` in your home folder. 
 ```
@@ -59,9 +59,9 @@ Below is a summary of the repos:
  - [https://github.com/yadaguru/yadaguru-admin](https://github.com/yadaguru/yadaguru-admin) - the internal-facing
  admin portal for managing Yadaguru content.
 
-##Step 6 - Configure the repos
+## Step 6 - Configure the repos
 
-###yadaguru-api
+### yadaguru-api
 
 ```
 cd ~/yadaguru/yadaguru-api
@@ -70,7 +70,7 @@ npm install
 
 This will install all dependencies for the API.
 
-###yadaguru-app
+### yadaguru-app
 
 ```
 cd ~/yadaguru/yadaguru-app
@@ -82,7 +82,7 @@ gulp build
 This will install all development and app dependencies, and build the js/css assets. *NOTE:* bower may ask you to resolve version conflicts
 for some packages. If this occurs, refer to the [bower.json](https://github.com/yadaguru/yadaguru-app/blob/master/bower.json) file for the correct version.
 
-###yadaguru-admin
+### yadaguru-admin
 
 ```
 cd ~/yadaguru/yadaguru-admin
@@ -93,7 +93,7 @@ This will install all development and app dependencies. For this project, `npm i
 `bower install` when finished. *NOTE:* bower may ask you to resolve version conflicts for some packages. If this
 occurs, refer to the [bower.json](https://github.com/yadaguru/yadaguru-aadmin/blob/master/bower.json) file for the correct version.
 
-##Step 7 - docker-compose up
+## Step 7 - docker-compose up
 
 This will bring up the entire Yadaguru development stack. *IMPORTANT NOTE:* This guide assumes that all repos will reside in a folder called `yadaguru` in your home folder. If you place the repos elsewhere, you will need to modify the [docker-compose.yml](https://github.com/yadaguru/dockerfiles/blob/master/compose/yada-dev-stack/docker-compose.yml) file in the `dockerfiles` repo to mount the volumes to the appropriate location.
 
@@ -157,7 +157,7 @@ Browing to [localhost:9000](http://localhost:9000) you should get the admin logi
 the password `password`. Once logged in, you should be able to view, create, update, and delete any of the
 resources.
 
-##Step 10 - Test
+## Step 10 - Test
 
 `yadaguru-api` and `yadaguru-admin` both have test suites. You can further verify that everything is working
 by running the tests. 
@@ -176,13 +176,13 @@ npm test
 
 to test the API.
 
-##Step 11 - Create an account and login.
+## Step 11 - Create an account and login.
 
 In order to work on the app, you will need to create an account on your local dev setup. To do this, follow the onboarding process in `yadaguru-app`. Any 10 digit number will work for the phone number. The generated confirmation code will be outputted to the Chrome dev tools console. Once you create an account, add a test school (and set a date at least 90 days from now).
 
 If you need to start fresh with a new account, click on the speech bubble icon and, and then select "Forget my phone number." This will delete your user, schools, and reminders from the database, as well as clear the local storage keys holding your access token and onboarding state.
 
-##Step 12 - Code!
+## Step 12 - Code!
 
 Congratulations! You now have your own personal Yadaguru running on your computer. We need lots of development
 help. Check out our [waffle.io](https://waffle.io/yadaguru/yadaguru-app) board to see where you can help.
@@ -192,7 +192,7 @@ Please create a feature branch off of master, and make a pull request when your 
 If you need assistance you can email us at [yadaguru@gmail.com](mailto:yadaguru@gmail.com), or hit us up in the
 `#yadaguru` channel in the [CodeForPhilly Slack](https://codeforphilly.slack.com/messages/yadaguru/).
 
-##Docker Tips
+## Docker Tips
 
 Below are some helpful commands for working with Docker.
 
@@ -243,7 +243,7 @@ docker exec -ti <container-name> bash
 Start bash in the container. Use this if you want to perform operations from within the container (this usually
 isn't necessary). `bash` can be replaced with any command that you would want to run from inside the container.
 
-##Connecting to the Database
+## Connecting to the Database
 
 Postgres is exposed on port 5432, if you need to connect directly to the database.
 
